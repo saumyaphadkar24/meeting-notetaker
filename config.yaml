@@ -1,0 +1,35 @@
+audio:
+  mic_device_index: 1  # MacBook Pro Microphone
+  sys_device_index: null
+
+detection:
+  analysis_window_sec: 30
+  silence_rms_threshold: 0.005
+  music_beat_threshold: 0.45
+  music_harmonic_threshold: 0.40
+  speaker_diversity_threshold: 0.35
+  min_speakers_for_meeting: 2
+  vad_aggressiveness: 2
+  meeting_min_duration_sec: 20
+  smoothing_windows: 3
+
+transcriber:
+  model_size: base
+  language: null
+  device: cpu
+  compute_type: int8
+  min_speech_duration_sec: 1.0
+  silence_threshold_sec: 1.5
+
+notes:
+  enabled: true
+  hotkey: "n"
+
+summarizer:
+  enabled: true
+  ollama_host: "http://localhost:11434"
+  ollama_model: "llama3.2:3b"
+
+storage:
+  output_dir: transcripts
+  include_timestamps: true

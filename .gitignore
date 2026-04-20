@@ -1,0 +1,12 @@
+.mtenv/
+transcripts/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.wav
+!tests/fixtures/*.wav
+.pytest_cache/
+.DS_Store
